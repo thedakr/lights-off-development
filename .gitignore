@@ -1,0 +1,29 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment and secrets
+.env
+.env.*
+credentials.json
+*.pem
+*.key
+
+# Dependencies (will vary by project)
+node_modules/
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Build output (will vary by project)
+dist/
+build/
+*.egg-info/
